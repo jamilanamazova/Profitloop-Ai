@@ -142,7 +142,7 @@ function Sidebar() {
                 </h1>
 
                 <p className="text-gray-400 text-sm whitespace-nowrap">
-                  ProfitLoop
+                  ProfitLoop AI
                 </p>
 
               </div>
